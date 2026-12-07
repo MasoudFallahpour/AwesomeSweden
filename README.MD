@@ -17,6 +17,10 @@ Here is the list of companies that support work visa sponsorship and relocation 
 - [Utopia Music](https://utopiamusic.com)
 - [Tradera](https://www.tradera.com/)
 - [LeoVegas](https://www.leovegas.com/)
+- [Stegra](https://stegra.com/)
+- [Redpine](https://www.redpine.ai/)
+- [Anyfin](https://www.anyfin.com/)
+- [Lovable](https://lovable.dev/)
 
 
 ## Job boards
@@ -26,6 +30,7 @@ Boards that help find tech roles with visa sponsorship or relocation signals (ve
 - [Jaabz](https://jaabz.com/) — Tech jobs with visa sponsorship, relocation, and remote filters
 - [Relocate.me](https://relocate.me/) — Relocation-focused tech jobs
 - [Landing.jobs](https://landing.jobs/) — Europe tech jobs with visa/work-permit filter
+- [Silicon Valhalla](https://siliconvalhalla.ai/jobs/countries/sweden/) — Tech jobs in Sweden and the other Nordic countries; each posting is marked when it mentions visa sponsorship or relocation support, and when it is in English
 
 ## Disclaimer
 
